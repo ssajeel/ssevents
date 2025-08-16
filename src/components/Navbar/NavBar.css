@@ -1,0 +1,107 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 0.5rem; /* Reduced padding for smaller height */
+  background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
+  color: #fff;
+  display: flex;
+  align-items: center;
+}
+
+.navbar a {
+  margin-right: 1rem;
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  z-index: 1;
+}
+
+.navbar a:hover {
+  color: #ffd700;
+  transform: scale(1.1);
+}
+
+.navbar a:last-child {
+  margin-right: 3rem; /* Increased right margin */
+}
+
+/* Dropdown styles */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 100%;
+  min-width: 160px;
+  background: linear-gradient(90deg, #2575fc 0%, #6a11cb 100%);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.3s;
+  border-radius: 0 0 8px 8px;
+  padding: 0.5rem 0;
+  z-index: 10;
+}
+
+.dropdown:hover .dropdown-content {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-content a {
+  color: #fff;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  display: block;
+  transition: background 0.3s, color 0.3s, transform 0.3s;
+}
+
+.dropdown-content a:hover {
+  background: #ffd700;
+  color: #000;
+  transform: translateX(5px);
+}
+
+.navbar-logo {
+  flex: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 2rem;
+  background: linear-gradient(135deg, #2575fc 0%, #6a11cb 100%);
+  border-radius: 50%;
+  padding: 0.3rem;
+  box-shadow: 0 2px 8px rgba(106, 17, 203, 0.15);
+}
+
+.navbar-logo img {
+  height: 40px;
+  width: 40px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
+  padding: 0.2rem;
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+}
+
+.nav-link.active {
+  color: #ffd700;
+}
